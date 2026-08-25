@@ -1,0 +1,900 @@
+{
+  "path": "Offline/LED_Flasher_with_Counter",
+  "foldername": "LED_Flasher_with_Counter",
+  "name": "LED_Flasher_with_Counter",
+  "title": "LED_Flasher_with_Counter",
+  "uuid": "2be2dd80e651426d8ad10e250e257fa2",
+  "created_at": "2026-06-18 10:14:32",
+  "updated_at": "2026-07-27 16:27:50",
+  "documents": [
+    {
+      "uuid": "f9a88d056b888fcd40b779dd93d5ce91",
+      "title": "Schematic1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "updateTime": 1785162470,
+      "createTime": 1781765137,
+      "histories": [],
+      "created_at": "2026-06-18 08:45:37",
+      "updated_at": "2026-07-27 16:27:50",
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "100nF",
+          7,
+          "RAD-0.1",
+          "C1,C3,C6,C8,C9,C10,C11",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "330nF",
+          1,
+          "RAD-0.1",
+          "C2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "220nF",
+          1,
+          "RAD-0.2",
+          "C4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "5uF",
+          1,
+          "CAP-D6.3×F2.5",
+          "C5",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10nF",
+          1,
+          "RAD-0.1",
+          "C7",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1N4148",
+          6,
+          "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+          "D1,D2,D3,D4,D5,D6",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "STMicroelectronics",
+            "Supplier": "LCSC",
+            "Supplier Part": "C13769"
+          }
+        ],
+        [
+          "RGB 5mm CC",
+          1,
+          "RGB-5MM",
+          "LED1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "LED-TH-3mm_R",
+          1,
+          "LED-TH_BD3.0_RED",
+          "LED2",
+          {
+            "Manufacturer Part": "204-10SDRD/S530-A3-L",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C84774"
+          }
+        ],
+        [
+          "LED-TH-3mm_B",
+          5,
+          "LED-TH_BD3.0_BLUE",
+          "LED3,LED5,LED7,LED9,LED11",
+          {
+            "Manufacturer Part": "204-10SUBC/S400-A4",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C86881"
+          }
+        ],
+        [
+          "LED-TH-3mm_W",
+          5,
+          "LED-TH_BD3.0_BLUE",
+          "LED4,LED6,LED8,LED10,LED12",
+          {
+            "Manufacturer Part": "204-10SUBC/S400-A4",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C86881"
+          }
+        ],
+        [
+          "FJ5161AH",
+          1,
+          "LED-SEG-TH_10P-L12.6-W19.0-P2.54-S15.24-BL",
+          "LED13",
+          {
+            "Manufacturer Part": "FJ5161AH",
+            "Manufacturer": "志浩",
+            "Supplier": "LCSC",
+            "Supplier Part": "C8093"
+          }
+        ],
+        [
+          "CHENZJ1:BUZZER_12X9.5RM6.5",
+          1,
+          "BUZ-TH_BD12.0-P6.50-D0.6_SEA-1285F",
+          "P1",
+          {
+            "Manufacturer Part": "chenzj1:Buzzer_12x9.5RM6.5",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900008742"
+          }
+        ],
+        [
+          "BC547C",
+          3,
+          "TO-92-3_L4.9-W3.7-P1.27-L",
+          "Q1,Q2,Q3",
+          {
+            "Manufacturer Part": "BC547C",
+            "Manufacturer": "LGE(鲁光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C713614"
+          }
+        ],
+        [
+          "22k",
+          2,
+          "R_AXIAL-0.4",
+          "R1,R13",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "330k",
+          1,
+          "R_AXIAL-0.4",
+          "R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "47k",
+          1,
+          "R_AXIAL-0.4",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "390",
+          1,
+          "R_AXIAL-0.4",
+          "R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "220",
+          8,
+          "R_AXIAL-0.4",
+          "R5,R24,R25,R26,R27,R28,R29,R30",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10k",
+          4,
+          "R_AXIAL-0.4",
+          "R6,R7,R11,R12",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4.7k",
+          1,
+          "R_AXIAL-0.4",
+          "R8",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "680",
+          11,
+          "R_AXIAL-0.4",
+          "R9,R14,R15,R16,R17,R18,R19,R20,R21,R22,R23",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "470",
+          1,
+          "R_AXIAL-0.4",
+          "R10",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100k",
+          1,
+          "RES-ADJ-TH_3386P",
+          "RP1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "SS12D00G5",
+          3,
+          "SW-TH_3P-L8.5-W3.5-P2.50_C9900146048",
+          "S1,S3,S5",
+          {
+            "Manufacturer Part": "SS12D00G5",
+            "Manufacturer": "YIZHI(逸致)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C50377149"
+          }
+        ],
+        [
+          "TS-6645DD6X6X6.5",
+          2,
+          "SW-TH_4P-L6.0-W6.0-TS-6645DD6X6X6.5",
+          "S2,S4",
+          {
+            "Manufacturer Part": "TS-6645DD6x6x6.5",
+            "Manufacturer": "CAX(创都)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C51927193"
+          }
+        ],
+        [
+          "LM7805T",
+          1,
+          "TO-220-3_L10.0-W4.5-P2.54-L",
+          "T1",
+          {
+            "Manufacturer Part": "LM7805T",
+            "Manufacturer": "HGC(华冠)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C507145"
+          }
+        ],
+        [
+          "NE555P",
+          1,
+          "DIP-8_L9.8-W6.6-P2.54-LS7.6-BL",
+          "U1",
+          {
+            "Manufacturer Part": "NE555P",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C46749"
+          }
+        ],
+        [
+          "CD4017BE",
+          1,
+          "DIP-16_16P-L20.2-W6.6-P2.54-LS7.6-BL",
+          "U2",
+          {
+            "Manufacturer Part": "CD4017BE",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C34519"
+          }
+        ],
+        [
+          "CD74HC93EE4",
+          1,
+          "PDIP-14_L19.3-W6.4-P2.54-LS9.0-BL",
+          "U3",
+          {
+            "Manufacturer Part": "CD74HC93EE4",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20345323"
+          }
+        ],
+        [
+          "SN74HC08NE4",
+          1,
+          "PDIP-14_L19.3-W6.5-P2.54-LS7.6-BL",
+          "U4",
+          {
+            "Manufacturer Part": "SN74HC08NE4",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20345708"
+          }
+        ],
+        [
+          "CD4511BE_C507153",
+          1,
+          "DIP-16_L19.8-W6.5-P2.54-LS7.6-BL",
+          "U5",
+          {
+            "Manufacturer Part": "CD4511BE",
+            "Manufacturer": "HGSEMI(华冠)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C507153"
+          }
+        ],
+        [
+          "XY-XH2.54-2PZZ",
+          1,
+          "CONN-TH_XY-XH2.54-2PZZ",
+          "XJ1",
+          {
+            "Manufacturer Part": "XY-XH2.54-2PZZ",
+            "Manufacturer": "XYECONN(辛译)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C53201001"
+          }
+        ]
+      ],
+      "components": {
+        "a1bddaea90b44e109a38e04d658aabfb": 10,
+        "796f27a2f95c4070916899a0a14f2e24": 1,
+        "fc217faf64a940a397750f89d4f53ff3": 3,
+        "0d4a55086bdd47d4a88ab2b4b941882f": 5,
+        "65d9a5530f884e5c92a192838f1387b7": 1,
+        "aac52597c6ec48e09ea3705a2f54d7d2": 10,
+        "2f9826200ff447f4af726d15978cd330": 1,
+        "5172df1433ae44439e597bca1407532f": 1,
+        "6d1444624d4b4388837c774e32c35da2": 1,
+        "fcaba4851eda4ca19d4326a668633a30": 1,
+        "f0bc163659d742bc8f021d00cdeb85b2": 25,
+        "10ef6812c442bf476dd26c0c12f96e15": 1,
+        "0e212809d9a24e5486b056ca5ec8d4bd": 1,
+        "4ad6e6a3b1fd9f4a673326ffdad269d0": 1,
+        "5dcec259b53245f1addaa7fad0b05ea1": 2,
+        "62a5d91115c34b5b8d27e6b924c6c14e": 6,
+        "3721972c581d4f99b226effb1db7a790": 1,
+        "e3da1ea5aa9548eb92784bf49493bd15": 1,
+        "13f39641d9d1426a9cfe7de7f4d0802a": 1,
+        "ed9bbfbb3b5b4cecb73e7cfb5522919a": 3,
+        "2ea437bd205547a7b3457b9e2b1bf21d": 1
+      }
+    },
+    {
+      "uuid": "a4d594ba6f096410dcf09682a8a3f592",
+      "puuid": "2be2dd80e651426d8ad10e250e257fa2",
+      "title": "PCB_LED_Flasher_with_Counter",
+      "filename": "PCB_LED_Flasher_with_Counter.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "5e63caf319a744359961e3f61053af74": 1,
+        "ea82fbe34d7840de9fdcf3145ab199ef": 9,
+        "75844c5980bb4094beb1dc6c0a3a9856": 1,
+        "f22f57806f1b484c9525ae585bd9e142": 1,
+        "6c939f0b67d24ba88150ca5feca61f68": 6,
+        "e2a5b22bba5645199e5fe86cbcc821c8": 1,
+        "bec79a4ea65a4f65ba290a03b598a762": 1,
+        "52c11d38b35a4fc594f3067d1697639d": 10,
+        "578a9f84d0884b7fb0d3f89c2458867d": 1,
+        "6924b36489de4921bb29ca14bf27c33f": 3,
+        "5905db98cde4487fbb177070aa85bbe1": 29,
+        "ce6e0cc9b0684cd986edbf86d7075dfd": 1,
+        "bc2e1c255e244a49b7bf67afee4b1636": 2,
+        "948e610cffd14df79f04c73832b1409b": 1,
+        "d02bd24390b14704889edf7a144138dd": 1,
+        "a8834d810e384ae1bfe2643c5db26b52": 1,
+        "c9aa8410633b470c99bd0e959140e8a4": 1,
+        "6b9f45041a6342899c19a4cbd1e41bf8": 1,
+        "1f423f14388b4b17afc87646625a53f6": 1,
+        "80607cae81644ed79d63e3832e9f2ecd": 3,
+        "7dcbe945235c467db49f5f3df7fb67fe": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "100nF",
+          7,
+          "RAD-0.1",
+          "C1,C3,C6,C8,C9,C10,C11",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "330nF",
+          1,
+          "RAD-0.1",
+          "C2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10nF",
+          1,
+          "RAD-0.1",
+          "C7",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "220nF",
+          1,
+          "RAD-0.2",
+          "C4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "5uF",
+          1,
+          "CAP-D6.3×F2.5",
+          "C5",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1N4148",
+          6,
+          "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+          "D1,D2,D3,D4,D5,D6",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "STMicroelectronics",
+            "Supplier": "LCSC",
+            "Supplier Part": "C13769"
+          }
+        ],
+        [
+          "RGB 5mm CC",
+          1,
+          "RGB-5MM",
+          "LED1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "LED-TH-3mm_R",
+          1,
+          "LED-TH_BD3.0_RED",
+          "LED2",
+          {
+            "Manufacturer Part": "204-10SDRD/S530-A3-L",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C84774"
+          }
+        ],
+        [
+          "LED-TH-3mm_B",
+          5,
+          "LED-TH_BD3.0_BLUE",
+          "LED3,LED5,LED7,LED9,LED11",
+          {
+            "Manufacturer Part": "204-10SUBC/S400-A4",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C86881"
+          }
+        ],
+        [
+          "LED-TH-3mm_W",
+          5,
+          "LED-TH_BD3.0_BLUE",
+          "LED4,LED6,LED8,LED10,LED12",
+          {
+            "Manufacturer Part": "204-10SUBC/S400-A4",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C86881"
+          }
+        ],
+        [
+          "FJ5161AH",
+          1,
+          "LED-SEG-TH_10P-L12.6-W19.0-P2.54-S15.24-BL",
+          "LED13",
+          {
+            "Manufacturer Part": "FJ5161AH",
+            "Manufacturer": "志浩",
+            "Supplier": "LCSC",
+            "Supplier Part": "C8093"
+          }
+        ],
+        [
+          "2207-P10MM",
+          1,
+          "BUZ-TH_BD22.0-P10.00_BUZZER_PIEZO_HX-2212",
+          "P1",
+          {
+            "Manufacturer Part": "2207-P10MM",
+            "Manufacturer": "XHXDZ(兴华鑫)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C49246969"
+          }
+        ],
+        [
+          "BC547C",
+          3,
+          "TO-92-3_L4.9-W3.7-P1.27-L",
+          "Q1,Q2,Q3",
+          {
+            "Manufacturer Part": "BC547C",
+            "Manufacturer": "LGE(鲁光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C713614"
+          }
+        ],
+        [
+          "22k",
+          1,
+          "R_AXIAL-0.4",
+          "R1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "330k",
+          1,
+          "R_AXIAL-0.4",
+          "R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "50k",
+          1,
+          "R_AXIAL-0.4",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "390",
+          1,
+          "R_AXIAL-0.4",
+          "R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "220",
+          1,
+          "R_AXIAL-0.4",
+          "R5",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10k",
+          4,
+          "R_AXIAL-0.4",
+          "R6,R7,R11,R12",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4.7k",
+          1,
+          "R_AXIAL-0.4",
+          "R8",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "680",
+          11,
+          "R_AXIAL-0.4",
+          "R9,R14,R15,R16,R17,R18,R19,R20,R21,R22,R23",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "470",
+          1,
+          "R_AXIAL-0.4",
+          "R10",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "22k",
+          1,
+          "R_AXIAL-0.4",
+          "R13",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "220",
+          7,
+          "R_AXIAL-0.4",
+          "R24,R25,R26,R27,R28,R29,R30",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100k",
+          1,
+          "RES-ADJ-TH_3386P",
+          "RP1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "Slide Switch",
+          3,
+          "SW-SMD_MST-12D18G4-SPDT-SLIDE-SWITCH",
+          "S1,S3,S5",
+          {
+            "Manufacturer Part": "MST-12D18G4 SPDT Slide Switch",
+            "Manufacturer": "SHOU HAN(首韩)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C49023767"
+          }
+        ],
+        [
+          "TS-6645DD6X6X6.5",
+          2,
+          "SW-TH_4P-L6.0-W6.0-TS-6645DD6X6X6.5",
+          "S2,S4",
+          {
+            "Manufacturer Part": "TS-6645DD6x6x6.5",
+            "Manufacturer": "CAX(创都)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C51927193"
+          }
+        ],
+        [
+          "LM7805T",
+          1,
+          "TO-220-3_L10.0-W4.5-P2.54-L",
+          "T1",
+          {
+            "Manufacturer Part": "LM7805T",
+            "Manufacturer": "HGC(华冠)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C507145"
+          }
+        ],
+        [
+          "NE555P",
+          1,
+          "DIP-8_L9.8-W6.6-P2.54-LS7.6-BL",
+          "U1",
+          {
+            "Manufacturer Part": "NE555P",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C46749"
+          }
+        ],
+        [
+          "CD4017BE",
+          1,
+          "DIP-16_16P-L20.2-W6.6-P2.54-LS7.6-BL",
+          "U2",
+          {
+            "Manufacturer Part": "CD4017BE",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C34519"
+          }
+        ],
+        [
+          "CD74HC93EE4",
+          1,
+          "PDIP-14_L19.3-W6.4-P2.54-LS9.0-BL",
+          "U3",
+          {
+            "Manufacturer Part": "CD74HC93EE4",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20345323"
+          }
+        ],
+        [
+          "SN74HC08NE4",
+          1,
+          "PDIP-14_L19.3-W6.5-P2.54-LS7.6-BL",
+          "U4",
+          {
+            "Manufacturer Part": "SN74HC08NE4",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20345708"
+          }
+        ],
+        [
+          "CD4511BE_C507153",
+          1,
+          "DIP-16_L19.8-W6.5-P2.54-LS7.6-BL",
+          "U5",
+          {
+            "Manufacturer Part": "CD4511BE",
+            "Manufacturer": "HGSEMI(华冠)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C507153"
+          }
+        ],
+        [
+          "XH-2.54 AW2",
+          1,
+          "CONN-TH_XH-2AW_C2908611",
+          "XJ1",
+          {
+            "Manufacturer Part": "XH-2AW",
+            "Manufacturer": "HCTL(华灿天禄)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2908611"
+          }
+        ]
+      ],
+      "updateTime": 1784133505,
+      "createTime": 1783572038,
+      "histories": [],
+      "created_at": "2026-07-09 06:40:38",
+      "updated_at": "2026-07-15 18:38:25"
+    }
+  ],
+  "content": "",
+  "stick": "",
+  "sort": [],
+  "schfilename": "CD4017 LED Flasher New Schematic.json",
+  "schfilemtime": 1785162470891
+}
